@@ -13,8 +13,11 @@ Anyways, this project, as I stated before, is my final project in my MAT 311 cla
 Yippee. 
 
 Download this project to your computer. I have included three datasets. 
+
 train.csv — training data with the target column Churn
+
 test.csv — test data without the Churn column
+
 sample_submission.csv — shows the correct submission format
 
 You won't need to worry about the third one, that was for me. You'll only work with train.csv and test.csv. 
