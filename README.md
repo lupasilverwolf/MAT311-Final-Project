@@ -1,5 +1,4 @@
 # MAT311-Final-Project
-This is a repository for my final project in my MAT311 class. 
 
 Hi! 
 Thank you for opening this file to read me. 
@@ -7,7 +6,7 @@ My name is Grace Fandrich, my favourite colour is burgundy, my favourite country
 ahem, sorry. You are not here to hear about my life story. You are here to see how you can run my project. I apologize. 
 
 ## Purpose
-Anyways, this project, as I stated before, is my final project in my MAT 311 class. Here is a copy paste of what my project was. 
+Anyways, this project is my final project in my MAT 311 class. Here is a copy paste of what my project was. 
 
 "Your task is to predict whether a customer will churn (i.e., discontinue their subscription) based on data collected about the customers You’ll build and evaluate machine-learning models using a dataset that simulates real-world subscription behaviour. Your predictions will be compared to a provided test set, and your performance will appear on the public leaderboard."
 
