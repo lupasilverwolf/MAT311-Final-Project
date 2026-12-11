@@ -5,7 +5,6 @@ Hi!
 Thank you for opening this file to read me. 
 
 My name is Grace Fandrich, my favourite colour is burgundy, my favourite country I have ever visited is Austria, and favourite movie is... 
-
 ahem, sorry. You are not here to hear about my life story. You are here to see how you can run my project. I apologize. 
 
 ## Purpose
