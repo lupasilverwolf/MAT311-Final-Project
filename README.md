@@ -27,7 +27,9 @@ You won't need to worry about the third one, that was for me. You'll only work w
 Run this! 
 `
 conda create -n credit_fraud --file requirements.txt
+
 conda activate credit_fraud
+
 python main.py
 `
 
