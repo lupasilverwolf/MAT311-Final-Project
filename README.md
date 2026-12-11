@@ -33,7 +33,7 @@ python main.py
 ```
 
 Any required dependencies (pandas, numpy, etc.) is written in `requirements.txt`. 
-It should run smoothly, although I cannot 100% promise that. (ADHD brain, sometimes I forget something random, like a # to comment out my comments.. oops.) It should give you interactive plots, perform basic EDA, train a dummy model, KNN model, logistic regression model, and decision tree model. Basically it'll follow my through process through the project, without my constant muttering of despair and the countless nights of "WhY iS mY CoDE nOT wORkINg???". You are welcome, you have been spared (for now). 
+It should run smoothly, although I cannot 100% promise that. (ADHD brain, sometimes I forget something random, like a # to comment out my comments.. oops.) It should give you interactive plots, perform basic EDA, train a dummy model, KNN model, logistic regression model, and decision tree model. Basically it'll follow my through process through the project, without my constant muttering of despair and the countless nights of "WhY iS mY CoDE nOT wORkINg???". You're welcome, you have been spared (for now). 
 
 It might take a while for it to run for you. I've used KNNImputers and such in some of the code, which... takes a while. Believe me, I know. If I had a nickel for every time I have crashed out over my computer because I thought it was broken, when in reality my old little computer was faithfully chugging through the code I asked it to run... well, let's say that I could at least buy an ice cream at Ivan Hoe's. 
 
