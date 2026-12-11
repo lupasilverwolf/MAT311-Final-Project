@@ -25,13 +25,11 @@ You won't need to worry about the third one, that was for me. You'll only work w
 
 ## Running this Repository
 Run this! 
-`
+```python
 conda create -n credit_fraud --file requirements.txt
-
 conda activate credit_fraud
-
 python main.py
-`
+```
 
 Any required dependencies (pandas, numpy, etc.) is written in `requirements.txt`. 
 It should run smoothly, although I cannot 100% promise that. (ADHD brain, sometimes I forget something random, like a # to comment out my comments.. oops.) 
