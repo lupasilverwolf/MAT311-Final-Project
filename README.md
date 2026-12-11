@@ -26,8 +26,8 @@ You won't need to worry about the third one, that was for me. You'll only work w
 ## Running this Repository
 Run this! 
 ```python
-conda create -n credit_fraud --file requirements.txt
-conda activate credit_fraud
+conda create -n churn_predictions --file requirements.txt
+conda activate churn_predictions
 python main.py
 ```
 
